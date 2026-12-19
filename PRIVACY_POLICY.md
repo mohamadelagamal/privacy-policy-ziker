@@ -1,142 +1,93 @@
-# Privacy Policy
+# Privacy Policy - Dhikr
 
-**Last Updated:** February 8, 2026
+Last updated: December 19, 2026
 
-## Introduction
+## In short
 
-This Privacy Policy describes how Islamic App ("we", "our", or "the app") handles information when you use our mobile application available on the Google Play Store. We are committed to protecting your privacy and being transparent about our practices.
+- Dhikr has no ads, no account and no sign-up, and we do not sell your data.
+- Your reading, notes, bookmarks and settings are kept on your phone only.
+- We use Google services to learn about crashes and general app use.
 
----
+## Location
 
-## 1. Information Collection and Use
+- If you allow it, your location is used on your phone to work out prayer times and the qibla.
+- To show your city name, the app uses Android's address service, which may send the coordinates to Google.
+- When you look for nearby mosques, your maps app or the Google Maps website opens with your location.
+- We do not keep your location on any server of ours. You can turn the permission off at any time in your phone's settings.
 
-Islamic App is designed with your privacy in mind. We want to be clear about what we do and do not collect:
+## Usage and crashes
 
-### What We DO NOT Collect:
+- Firebase Analytics: general information such as phone model, Android version, approximate country and app opens, and the steps of making a Reel, such as the surah number and reciter. What you type there is not sent.
+- Firebase Crashlytics: after a crash, a technical report with the phone model, app version and where it failed.
+- Firebase Remote Config: to learn whether an app update is available.
+- Firebase uses a number that identifies the app on your phone. We do not use the advertising ID.
 
-- Personal identification information (name, email, phone number)
-- User accounts or login credentials
-- Location data
-- Contact lists or address books
-- Photos, videos, or media files
-- Financial or payment information
-- Any other personally identifiable information
+## Internet connections
 
-### What We DO Collect:
+- Recitations, pages and backgrounds are downloaded from outside servers, including mp3quran, EveryAyah and GitHub. Like any website, they see your phone's IP address.
+- When you search for a Reel background, your search words are sent to Pexels or Pixabay.
 
-- **App Preferences:** Settings and preferences you configure within the app (such as notification preferences, display settings) are stored locally on your device only.
-- **Prayer Time Calculations:** If you use the prayer times feature, the app may use your device's general location (city/country level) to calculate accurate prayer times. This information is processed locally on your device and is not transmitted to our servers.
+## Permissions
 
----
+- Photos, videos and audio files you choose stay on your phone.
+- Camera: only to show the qibla direction in front of you. No picture is recorded or sent.
+- Phone state: to stop the adhan during a call. We do not read your number or call history.
+- Notifications and alarms: for prayer and adhkar reminders.
 
-## 2. Log Data
+## Your data and rights
 
-We do not collect log data or analytics from your use of the app. The app operates entirely on your device without sending usage information to external servers.
+- To delete everything on the phone, clear the app's data in your phone's settings or uninstall it.
+- If you email us, we use your message only to reply. It includes the app version and phone model, which you can delete before sending.
+- For any question or request about your data, write to the email below. If this policy changes, we will update this page and its date.
 
-However, please note that the Google Play Store may collect certain technical information about app installations and updates as part of their standard platform operations. This is governed by Google's Privacy Policy, not ours.
+## Contact us
 
----
-
-## 3. Cookies
-
-Islamic App does not use cookies or similar tracking technologies. All app data is stored locally on your device using standard Android storage mechanisms.
-
----
-
-## 4. Third-Party Services
-
-Islamic App does not integrate with any third-party services, including but not limited to:
-
-- Google Play Services (beyond standard app distribution)
-- Firebase or other analytics platforms
-- AdMob or other advertising networks
-- Social media platforms
-- Cloud storage services
-
-The app functions entirely offline and does not require an internet connection for its core features (Azkar, Quran reading, Dhikr counter, Prayer times).
+mohamad.elgamal.tech@gmail.com
 
 ---
 
-## 5. Data Security
+# سياسة الخصوصية - ذكر
 
-Since we do not collect or transmit personal data, there is minimal security risk associated with using Islamic App. All app preferences and settings are stored securely on your device using Android's standard security mechanisms.
+آخر تحديث: 19 ديسمبر 2026
 
-We recommend that you:
+## المختصر
 
-- Keep your device's operating system updated
-- Use device security features (screen lock, encryption) as provided by Android
-- Download the app only from official sources (Google Play Store)
+- لا توجد إعلانات في «ذكر» ولا حساب ولا تسجيل، ولا نبيع بياناتك.
+- قراءتك وملاحظاتك وعلاماتك وإعداداتك محفوظة على جهازك فقط.
+- نستخدم خدمات من Google لمعرفة الأعطال وفهم استخدام التطبيق بشكل عام.
 
----
+## الموقع
 
-## 6. Children's Privacy
+- يُستخدم موقعك، إذا سمحت به، لحساب مواقيت الصلاة واتجاه القبلة على جهازك.
+- لإظهار اسم مدينتك يستخدم التطبيق خدمة العناوين في أندرويد، وقد تُرسل الإحداثيات إلى Google لهذا الغرض.
+- عند البحث عن المساجد القريبة يُفتح تطبيق الخرائط أو موقع خرائط Google ومعه موقعك.
+- لا نحتفظ بموقعك على أي خادم خاص بنا. يمكنك إيقاف الإذن في أي وقت من إعدادات الجهاز.
 
-Islamic App is suitable for users of all ages, including children under 13. We are committed to complying with the Children's Online Privacy Protection Act (COPPA) and similar regulations worldwide.
+## الاستخدام والأعطال
 
-Since our app does not collect any personal information from any users, including children, there are no special privacy concerns for younger users. Parents and guardians can feel confident that their children's privacy is fully protected when using Islamic App.
+- Firebase Analytics: معلومات عامة مثل نوع الجهاز وإصدار أندرويد والبلد التقريبي وفتح التطبيق، وخطوات إنشاء الريلز مثل رقم السورة والقارئ. لا نرسل ما تكتبه فيه.
+- Firebase Crashlytics: عند حدوث عطل يُرسل تقرير تقني فيه نوع الجهاز وإصدار التطبيق ومكان العطل.
+- Firebase Remote Config: لمعرفة هل يوجد تحديث للتطبيق.
+- يستخدم Firebase رقمًا يميّز نسخة التطبيق على جهازك. لا نستخدم معرّف الإعلانات.
 
-**Important:** We do not knowingly collect personal information from children or adults. The app does not require registration, does not have social features, and does not collect any data that could identify individual users.
+## الاتصال بالإنترنت
 
----
+- تُنزَّل التلاوات والصفحات والخلفيات من خوادم خارجية، منها mp3quran وEveryAyah وGitHub. هذه الخوادم ترى عنوان الإنترنت (IP) لجهازك مثل أي موقع.
+- عند البحث عن خلفية للريلز تُرسل كلمات البحث إلى Pexels أو Pixabay.
 
-## 7. Links to Other Sites
+## الأذونات
 
-Islamic App does not contain links to external websites or services. All content is contained within the app itself.
+- الصور والفيديوهات والملفات الصوتية التي تختارها تبقى على جهازك.
+- الكاميرا: لعرض اتجاه القبلة أمامك فقط. لا نسجّل ولا نرسل أي صورة.
+- حالة الهاتف: لإيقاف الأذان عند وجود مكالمة. لا نقرأ رقمك ولا سجل مكالماتك.
+- الإشعارات والمنبهات: لتنبيهات الصلاة والأذكار.
 
----
+## بياناتك وحقوقك
 
-## 8. Changes to This Privacy Policy
+- لحذف كل ما على الجهاز: امسح بيانات التطبيق من إعدادات الجهاز أو أزل التطبيق.
+- إذا راسلتنا بالبريد نستخدم رسالتك للرد عليك فقط. تحتوي الرسالة على إصدار التطبيق ونوع الجهاز، ويمكنك حذفهما قبل الإرسال.
+- لأي سؤال أو طلب بخصوص بياناتك راسلنا على البريد بالأسفل. إذا تغيّرت هذه السياسة سنحدّث هذه الصفحة وتاريخها.
 
-We may update our Privacy Policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons. When we make changes, we will:
+## تواصل معنا
 
-- Update the "Last Updated" date at the top of this policy
-- Post the new Privacy Policy on this page
-- Notify users through an in-app notification if the changes are significant
-
-We encourage you to review this Privacy Policy periodically. Your continued use of Islamic App after any changes constitutes your acceptance of the updated policy.
-
----
-
-## 9. Your Rights
-
-Since we do not collect personal data, there is no personal information for you to access, modify, or delete from our servers. All app data is stored locally on your device and can be managed as follows:
-
-- **Reset App Settings:** You can reset all app preferences through the app's settings menu
-- **Clear All Data:** You can clear all app data through your device's Settings > Apps > Islamic App > Storage > Clear Data
-- **Uninstall:** Uninstalling the app will remove all associated data from your device
-
----
-
-## 10. Contact Us
-
-If you have any questions, concerns, or suggestions regarding this Privacy Policy or our privacy practices, please feel free to contact us:
-
-**Email:** support@islamicapp.example.com
-
-**Developer:** Islamic App Development Team
-
-We strive to respond to all inquiries within 48 hours during business days.
-
----
-
-## 11. Compliance
-
-This Privacy Policy is designed to comply with:
-
-- Google Play Developer Program Policies
-- General Data Protection Regulation (GDPR)
-- Children's Online Privacy Protection Act (COPPA)
-- California Consumer Privacy Act (CCPA)
-- Other applicable privacy laws and regulations
-
----
-
-## Summary
-
-**In simple terms:** Islamic App is a privacy-focused application that does not collect, store, or share any personal information. All app functionality works locally on your device. You can use the app with complete peace of mind knowing that your privacy is fully protected.
-
----
-
-© 2026 Islamic App. All rights reserved.
-
-This privacy policy is effective as of February 8, 2026.
+mohamad.elgamal.tech@gmail.com
