@@ -1,93 +1,105 @@
-# Privacy Policy - Dhikr
+# سياسة الخصوصية
 
-Last updated: December 19, 2026
+آخر تحديث: 19 ديسمبر 2026
 
-## In short
+لا إعلانات ولا حساب، ولا نبيع بياناتك. قراءتك وملاحظاتك تبقى على هاتفك. وهذا كل ما يخرج منه، ومن يستلمه.
 
-- Dhikr has no ads, no account and no sign-up, and we do not sell your data.
-- Your reading, notes, bookmarks and settings are kept on your phone only.
-- We use Google services to learn about crashes and general app use.
+## يبقى على هاتفك
 
-## Location
+- **قراءتك وعلاماتك**: موضع القراءة والختمات والمفضلة.
+- **ملاحظاتك**: لا يرسلها التطبيق إلينا ولا إلى غيرنا، إلا إذا شاركتها بنفسك.
+- **إعداداتك**: طريقة الحساب والمؤذن والتنبيهات وحجم الخط.
+- **الصور والفيديوهات والأصوات التي تختارها**: تُستخدم داخل التطبيق على هاتفك.
 
-- If you allow it, your location is used on your phone to work out prayer times and the qibla.
-- To show your city name, the app uses Android's address service, which may send the coordinates to Google.
-- When you look for nearby mosques, your maps app or the Google Maps website opens with your location.
-- We do not keep your location on any server of ours. You can turn the permission off at any time in your phone's settings.
+## يخرج تلقائيًا
 
-## Usage and crashes
+يحدث هذا أثناء استخدام التطبيق مع وجود إنترنت.
 
-- Firebase Analytics: general information such as phone model, Android version, approximate country and app opens, and the steps of making a Reel, such as the surah number and reciter. What you type there is not sent.
-- Firebase Crashlytics: after a crash, a technical report with the phone model, app version and where it failed.
-- Firebase Remote Config: to learn whether an app update is available.
-- Firebase uses a number that identifies the app on your phone. We do not use the advertising ID.
+- **إحصاءات الاستخدام** (يستلمه: Google Firebase Analytics): نوع الهاتف وإصدار أندرويد والبلد التقريبي وفتح التطبيق، وخطوات إنشاء الريلز مثل رقم السورة والقارئ. لا يُرسل ما تكتبه. نستخدمها لتحسين التطبيق.
+- **تقارير الأعطال** (يستلمه: Google Firebase Crashlytics): نوع الهاتف وإصدار التطبيق ومكان العطل، لنصلحه.
+- **السؤال عن التحديثات** (يستلمه: Google Firebase Remote Config): لنعرف هل يوجد إصدار أحدث.
 
-## Internet connections
+يميّز Firebase نسخة التطبيق على هاتفك برقم خاص بها، وليس باسمك. لا نستخدم معرّف الإعلانات. تحتفظ Google بهذه البيانات حسب [سياسة خصوصية Google](https://policies.google.com/privacy).
 
-- Recitations, pages and backgrounds are downloaded from outside servers, including mp3quran, EveryAyah and GitHub. Like any website, they see your phone's IP address.
-- When you search for a Reel background, your search words are sent to Pexels or Pixabay.
+## يخرج عندما تستخدم ميزة
 
-## Permissions
+- **إحداثيات موقعك** (يستلمه: خدمة العناوين في أندرويد، من Google): لإظهار اسم مدينتك إذا سمحت بالموقع.
+- **موقعك لعرض المساجد القريبة** (يستلمه: تطبيق الخرائط أو خرائط Google): عندما تطلب فتح الخريطة.
+- **تنزيل التلاوات والصفحات والخلفيات** (يستلمه: mp3quran وEveryAyah وGitHub وخوادم مشابهة): ترى عنوان الإنترنت (IP) لهاتفك، مثل أي موقع تزوره.
+- **كلمات البحث عن خلفية للريلز** (يستلمه: Pexels أو Pixabay): لإحضار صور وفيديوهات تناسب بحثك.
 
-- Photos, videos and audio files you choose stay on your phone.
-- Camera: only to show the qibla direction in front of you. No picture is recorded or sent.
-- Phone state: to stop the adhan during a call. We do not read your number or call history.
-- Notifications and alarms: for prayer and adhkar reminders.
+## الأذونات ولماذا نطلبها
 
-## Your data and rights
+- **الموقع**: لحساب مواقيت الصلاة واتجاه القبلة على هاتفك.
+- **الكاميرا**: لعرض اتجاه القبلة أمامك فقط. لا نسجّل ولا نرسل أي صورة.
+- **حالة الهاتف**: لإيقاف الأذان عند وجود مكالمة. لا نقرأ رقمك ولا سجل مكالماتك.
+- **الإشعارات والمنبهات**: لتنبيهات الصلاة والأذكار في وقتها.
+- **الملفات الصوتية**: لتختار صوت الأذان من هاتفك.
+- **الظهور فوق التطبيقات**: لعرض الأذكار والتنبيهات العائمة إذا شغّلتها.
 
-- To delete everything on the phone, clear the app's data in your phone's settings or uninstall it.
-- If you email us, we use your message only to reply. It includes the app version and phone model, which you can delete before sending.
-- For any question or request about your data, write to the email below. If this policy changes, we will update this page and its date.
+## التحكم في بياناتك
 
-## Contact us
+- **إيقاف إذن**: من إعدادات هاتفك، ثم التطبيقات، ثم ذكر، ثم الأذونات.
+- **حذف ما على الهاتف**: امسح بيانات التطبيق من إعدادات هاتفك أو أزل التطبيق. أما الإحصاءات وتقارير الأعطال التي وصلت إلى Google فتبقى عندها المدة التي تحددها.
+- **الأطفال**: التطبيق مناسب لجميع الأعمار، ولا يطلب من أحد اسمًا أو عمرًا أو بريدًا. ما ذكرناه في «يخرج تلقائيًا» ينطبق على كل المستخدمين.
+- **تغيير هذه السياسة**: نحدّث هذه الصفحة وتاريخها.
+
+## عندك سؤال أو طلب عن بياناتك؟
+
+راسلنا وسنرد عليك. تحتوي رسالتك من التطبيق على إصداره ونوع هاتفك، ويمكنك حذفهما قبل الإرسال.
 
 mohamad.elgamal.tech@gmail.com
 
 ---
 
-# سياسة الخصوصية - ذكر
+# Privacy policy
 
-آخر تحديث: 19 ديسمبر 2026
+Last updated: December 19, 2026
 
-## المختصر
+No ads, no account, and we do not sell your data. Your reading and notes stay on your phone. Below is everything that leaves it, and who receives it.
 
-- لا توجد إعلانات في «ذكر» ولا حساب ولا تسجيل، ولا نبيع بياناتك.
-- قراءتك وملاحظاتك وعلاماتك وإعداداتك محفوظة على جهازك فقط.
-- نستخدم خدمات من Google لمعرفة الأعطال وفهم استخدام التطبيق بشكل عام.
+## Stays on your phone
 
-## الموقع
+- **Your reading and bookmarks**: Your place, khatmas and favourites.
+- **Your notes**: The app does not send them to us or anyone else, unless you share them yourself.
+- **Your settings**: Calculation method, muezzin, reminders and text size.
+- **Photos, videos and sounds you choose**: Used inside the app on your phone.
 
-- يُستخدم موقعك، إذا سمحت به، لحساب مواقيت الصلاة واتجاه القبلة على جهازك.
-- لإظهار اسم مدينتك يستخدم التطبيق خدمة العناوين في أندرويد، وقد تُرسل الإحداثيات إلى Google لهذا الغرض.
-- عند البحث عن المساجد القريبة يُفتح تطبيق الخرائط أو موقع خرائط Google ومعه موقعك.
-- لا نحتفظ بموقعك على أي خادم خاص بنا. يمكنك إيقاف الإذن في أي وقت من إعدادات الجهاز.
+## Leaves automatically
 
-## الاستخدام والأعطال
+This happens while you use the app with an internet connection.
 
-- Firebase Analytics: معلومات عامة مثل نوع الجهاز وإصدار أندرويد والبلد التقريبي وفتح التطبيق، وخطوات إنشاء الريلز مثل رقم السورة والقارئ. لا نرسل ما تكتبه فيه.
-- Firebase Crashlytics: عند حدوث عطل يُرسل تقرير تقني فيه نوع الجهاز وإصدار التطبيق ومكان العطل.
-- Firebase Remote Config: لمعرفة هل يوجد تحديث للتطبيق.
-- يستخدم Firebase رقمًا يميّز نسخة التطبيق على جهازك. لا نستخدم معرّف الإعلانات.
+- **Usage statistics** (Received by: Google Firebase Analytics): Phone model, Android version, approximate country, app opens, and the steps of making a Reel, such as the surah number and reciter. What you type is not sent. We use this to improve the app.
+- **Crash reports** (Received by: Google Firebase Crashlytics): Phone model, app version and where it failed, so we can fix it.
+- **Update checks** (Received by: Google Firebase Remote Config): To learn whether a newer version is available.
 
-## الاتصال بالإنترنت
+Firebase tells one copy of the app from another by a number, not by your name. We do not use the advertising ID. Google keeps this data under [Google's privacy policy](https://policies.google.com/privacy).
 
-- تُنزَّل التلاوات والصفحات والخلفيات من خوادم خارجية، منها mp3quran وEveryAyah وGitHub. هذه الخوادم ترى عنوان الإنترنت (IP) لجهازك مثل أي موقع.
-- عند البحث عن خلفية للريلز تُرسل كلمات البحث إلى Pexels أو Pixabay.
+## Leaves when you use a feature
 
-## الأذونات
+- **Your location coordinates** (Received by: Android's address service, by Google): To show the name of your city, if you allow location.
+- **Your location for nearby mosques** (Received by: Your maps app or Google Maps): When you ask to open the map.
+- **Downloading recitations, pages and backgrounds** (Received by: mp3quran, EveryAyah, GitHub and similar servers): They see your phone's IP address, like any website you visit.
+- **Search words for a Reel background** (Received by: Pexels or Pixabay): To find photos and videos that match.
 
-- الصور والفيديوهات والملفات الصوتية التي تختارها تبقى على جهازك.
-- الكاميرا: لعرض اتجاه القبلة أمامك فقط. لا نسجّل ولا نرسل أي صورة.
-- حالة الهاتف: لإيقاف الأذان عند وجود مكالمة. لا نقرأ رقمك ولا سجل مكالماتك.
-- الإشعارات والمنبهات: لتنبيهات الصلاة والأذكار.
+## Permissions and why we ask
 
-## بياناتك وحقوقك
+- **Location**: To work out prayer times and the qibla on your phone.
+- **Camera**: Only to show the qibla direction in front of you. No picture is recorded or sent.
+- **Phone state**: To stop the adhan during a call. We do not read your number or call history.
+- **Notifications and alarms**: For prayer and adhkar reminders on time.
+- **Audio files**: So you can choose an adhan sound from your phone.
+- **Display over other apps**: To show floating adhkar and alerts, if you turn them on.
 
-- لحذف كل ما على الجهاز: امسح بيانات التطبيق من إعدادات الجهاز أو أزل التطبيق.
-- إذا راسلتنا بالبريد نستخدم رسالتك للرد عليك فقط. تحتوي الرسالة على إصدار التطبيق ونوع الجهاز، ويمكنك حذفهما قبل الإرسال.
-- لأي سؤال أو طلب بخصوص بياناتك راسلنا على البريد بالأسفل. إذا تغيّرت هذه السياسة سنحدّث هذه الصفحة وتاريخها.
+## Control your data
 
-## تواصل معنا
+- **Turn off a permission**: In your phone's settings, open Apps, then Dhikr, then Permissions.
+- **Delete what is on the phone**: Clear the app's data in your phone's settings, or uninstall the app. Statistics and crash reports that already reached Google stay there for the time Google sets.
+- **Children**: The app suits all ages and does not ask anyone for a name, age or email. “Leaves automatically” above applies to every user.
+- **Changes to this policy**: We update this page and its date.
+
+## A question or request about your data?
+
+Write to us and we will reply. A message sent from the app includes its version and your phone model, which you can delete before sending.
 
 mohamad.elgamal.tech@gmail.com
